@@ -1,73 +1,115 @@
 # Licensing
 
-Author and maintainer: Sukarna Jana (BeeBotix)
+Copyright © 2026 Sukarna Jana (BeeBotix) and BeeOpenVTX contributors, except where ownership is stated otherwise.
 
-Copyright © 2026 Sukarna Jana and BeeOpenVTX contributors, except where ownership is stated otherwise.
+Original source: https://github.com/Sukarnascience/BeeOpenVTX
 
-Source repository: https://github.com/Sukarnascience/BeeOpenVTX
+BeeOpenVTX is open source. Anyone may use, fork, modify and sell work based on it, **but you must give credit and follow the licences below.** The same licences apply to everyone and to every version, V0/V1 included.
 
-This repository has two parts with different terms. **Being able to see a file here does not mean you may use it.**
+## Credit is required
 
-## Part A: V0/V1 and shared core (all rights reserved)
+If you share, publish or sell BeeOpenVTX, or anything based on it, the licences require you to:
 
-V0/V1 is the academic part of this project. It is **not yet released under an open licence**.
+1. **Keep the original notices**, including the copyright, licence and source link.
+2. **Say that you changed it**, if you did.
+3. **Include or link to the licence**, as that licence requires.
+4. **Share your hardware source** under the same licence, if you distribute modified hardware or products made from it.
 
-| Path | Material |
+Please use this credit:
+
+> Based on BeeOpenVTX by Sukarna Jana (BeeBotix) and contributors.
+> Original source: https://github.com/Sukarnascience/BeeOpenVTX
+> Changes made: [describe your changes, or "none"]
+
+Good places for it are your README, product documentation, "About" screen and, for hardware, the PCB silkscreen or case.
+
+**Removing the notices or presenting this work as entirely your own breaks the licence**, and you may lose the right to use it.
+
+## Which licence applies
+
+| Path | Material | Licence (SPDX identifier) |
+|---|---|---|
+| `hardware/` | Schematics, PCB layouts, BOMs, fabrication and mechanical files | `CERN-OHL-S-2.0` |
+| `fpga/` | RTL, constraints, testbenches and simulation models | `Apache-2.0` |
+| `esp_fw/` | ESP companion firmware | `Apache-2.0` |
+| `tools/` | Build, test and analysis scripts | `Apache-2.0` |
+| `docs/`, except `docs/thesis/` | Documentation, figures and benchmark data | `CC-BY-4.0` |
+| Root `.md` files | Project documentation | `CC-BY-4.0` |
+| `docs/thesis/` | Written dissertation | See [docs/thesis/LICENSE.md](docs/thesis/LICENSE.md) |
+
+A licence notice inside a file, or in its accompanying `.license` file, takes priority over this table.
+
+## What each licence requires
+
+| Licence | You may | You must |
+|---|---|---|
+| **CERN-OHL-S-2.0** (hardware) | Use, modify, make and sell | Keep the notices and source link, record your changes, and share the complete source of modified designs and products made from them |
+| **Apache-2.0** (gateware, firmware and tools) | Use, modify and sell, including in closed products | Include the licence and the `NOTICE` file, keep the notices, and state which files you changed |
+| **CC-BY-4.0** (documentation) | Share and adapt, including commercially | Give credit, link to the licence and indicate changes |
+
+This is a summary. The full texts in `LICENSES/` take precedence, and nothing in this file adds conditions to them.
+
+## Who can contribute
+
+This section covers changes to this repository only. It does not limit anyone's right to use, fork or modify the project.
+
+| Part | Changes accepted from |
 |---|---|
-| `hardware/variants/v0_v1_csi_dsi/`, `fpga/variants/v0_v1/` | V0/V1 designs |
-| `hardware/common/`, `hardware/libs/`, `fpga/common/`, `fpga/sim/` | Shared core |
-| `esp_fw/`, `tools/` | Firmware and scripts |
-| `docs/benchmarks/`, `docs/thesis/` | Results and dissertation material |
+| V0/V1 | The author, BITS Pilani and Tonbo Imaging |
+| Shared core, until V0/V1 is complete | The author, BITS Pilani and Tonbo Imaging |
+| Shared core, after V0/V1 is complete | Everyone |
+| V2 onwards | Everyone |
 
-Without prior written permission from the rights holder, you may not:
+All changes are made through pull requests and need the maintainer's approval.
 
-- copy, modify or distribute this material
-- manufacture, sell or deploy anything based on it
-- use it in a product, service, tender, proposal or patent application
-- submit or present it as your own work
+The shared core is `hardware/common/`, `hardware/libs/`, `fpga/common/`, `fpga/sim/`, `esp_fw/` and `tools/`.
 
-This applies to every person and organisation, including companies, employers, suppliers, sponsors and institutions. The only exceptions are rights that exist by law, under an applicable policy or in a written agreement. GitHub's own terms also allow users to view and fork public repositories on GitHub.
+Unless you clearly state otherwise, any contribution you submit is provided under the licence that applies to that part of the repository. By contributing, you confirm that you have the right to submit it.
 
-Copyright ownership of this part is subject to the BITS Pilani IPR Policy and any written agreements.
+## Support does not transfer ownership
 
-**Planned release:** after written approval, the intention is to release hardware under `CERN-OHL-S-2.0`, and gateware, firmware and tools under `Apache-2.0`. Those licences apply only once this file is updated to say so.
-
-## Part B: V2–V5 and general documentation (open)
-
-V2–V5 are independent work and are not part of the dissertation.
-
-| Path | Licence (SPDX identifier) |
-|---|---|
-| `hardware/variants/v2_csi_hdmi/`, `v3_csi_uvc/`, `v4_v5_hdmi_bridge/` | `CERN-OHL-S-2.0` |
-| `fpga/variants/v2/`, `v3/`, `v4_v5/` | `Apache-2.0` |
-| `docs/ip_and_compliance/` and root `.md` files | `CC-BY-4.0` |
-
-The full licence texts are in `LICENSES/` and take precedence over any summary. These licences do not extend to Part A material that a V2–V5 design depends on.
-
-A licence notice inside a file takes priority over these tables. Any path not listed is all rights reserved.
-
-## Support does not transfer rights
-
-Providing parts, funding, equipment, supervision or advice does not by itself give anyone ownership of this project or a licence to use it, except where the law, an applicable policy or a written agreement says otherwise.
-
-## Credit
-
-Any permitted use must keep the existing notices and credit:
-
-> BeeOpenVTX by Sukarna Jana (BeeBotix). https://github.com/Sukarnascience/BeeOpenVTX
+Providing parts, funding, supervision or advice does not by itself transfer ownership of this project, except where the law, an applicable policy or a written agreement says otherwise.
 
 ## Third-party material
 
-Third-party material keeps its original licence and is listed in `THIRD_PARTY_NOTICES.md`.
+Third-party material keeps its original licence and is listed in `THIRD_PARTY_NOTICES.md`. FPGA vendor IP and tools are subject to the vendor's own terms, so check those before distributing a bitstream.
 
-## Contributions
+## File notices
 
-Contributions to Part B are accepted under the licence shown for that path. By contributing, you confirm that you have the right to submit the work. Outside contributions to Part A are not accepted at present.
+Every source file should carry one of these notices. Do not remove them from copies or modified versions.
 
-## Names
+**RTL and C/C++**
 
-No permission is given to use the BeeOpenVTX or BeeBotix names in a way that suggests endorsement.
+```text
+// SPDX-FileCopyrightText: 2026 Sukarna Jana (BeeBotix) and BeeOpenVTX contributors
+// SPDX-License-Identifier: Apache-2.0
+// Original source: https://github.com/Sukarnascience/BeeOpenVTX
+```
+
+**Python and shell scripts**
+
+```text
+# SPDX-FileCopyrightText: 2026 Sukarna Jana (BeeBotix) and BeeOpenVTX contributors
+# SPDX-License-Identifier: Apache-2.0
+# Original source: https://github.com/Sukarnascience/BeeOpenVTX
+```
+
+**Hardware** (schematic title block and, where space allows, PCB silkscreen)
+
+```text
+Copyright 2026 Sukarna Jana (BeeBotix) and BeeOpenVTX contributors
+Licensed under CERN-OHL-S-2.0
+Source: https://github.com/Sukarnascience/BeeOpenVTX
+```
+
+For files that cannot hold comments, add a text file with the same name plus `.license`.
+
+## Names and trademarks
+
+These licences do not allow use of the BeeOpenVTX, BeeBotix, BITS Pilani or Tonbo Imaging names or logos in a way that suggests endorsement. Using the names to give credit is allowed. All names and trademarks belong to their owners.
 
 ## No warranty
 
-All material is provided **"AS IS", without warranty of any kind**, to the extent permitted by law. Nothing here provides radio certification, spectrum authorisation, aviation approval or export clearance.
+All material is provided **"AS IS", without warranty of any kind**, and liability is limited as set out in the applicable licence and to the extent permitted by law.
+
+These licences do not provide radio certification, spectrum authorisation, aviation approval, export clearance or permission to use third-party patents. Anyone who builds, sells or operates a design is responsible for meeting the laws that apply to them.
