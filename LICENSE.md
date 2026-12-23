@@ -1,101 +1,73 @@
 # Licensing
 
-Copyright © 2026 Sukarna Jana (BeeBotix) and BeeOpenVTX contributors
+Author and maintainer: Sukarna Jana (BeeBotix)
+
+Copyright © 2026 Sukarna Jana and BeeOpenVTX contributors, except where ownership is stated otherwise.
 
 Source repository: https://github.com/Sukarnascience/BeeOpenVTX
 
-BeeOpenVTX uses different licences for different kinds of material. The full licence texts are in the `LICENSES/` folder.
+This repository has two parts with different terms. **Being able to see a file here does not mean you may use it.**
 
-## Which licence applies
+## Part A: V0/V1 and shared core (all rights reserved)
 
-| Path | Material | Licence (SPDX identifier) |
-|---|---|---|
-| `hardware/` | Schematics, PCB layouts, BOMs, fabrication and mechanical files | `CERN-OHL-S-2.0` |
-| `fpga/` | RTL, constraints, testbenches and simulation models | `Apache-2.0` |
-| `esp_fw/` | ESP companion firmware | `Apache-2.0` |
-| `tools/` | Build, test and analysis scripts | `Apache-2.0` |
-| `docs/`, except `docs/thesis/` | Documentation, figures and benchmark data | `CC-BY-4.0` |
-| Root `.md` files | Project documentation | `CC-BY-4.0` |
-| `docs/thesis/` | Dissertation material | As marked in each file |
+V0/V1 is the academic part of this project. It is **not yet released under an open licence**.
 
-If more than one licence could apply, use this order:
+| Path | Material |
+|---|---|
+| `hardware/variants/v0_v1_csi_dsi/`, `fpga/variants/v0_v1/` | V0/V1 designs |
+| `hardware/common/`, `hardware/libs/`, `fpga/common/`, `fpga/sim/` | Shared core |
+| `esp_fw/`, `tools/` | Firmware and scripts |
+| `docs/benchmarks/`, `docs/thesis/` | Results and dissertation material |
 
-1. The licence stated in the file itself or in its accompanying `.license` file
-2. The licence stated in the nearest parent folder
-3. The table above
+Without prior written permission from the rights holder, you may not:
 
-Files in `docs/thesis/` that carry no licence notice are **not** covered by an open licence. University copyright terms may apply to them.
+- copy, modify or distribute this material
+- manufacture, sell or deploy anything based on it
+- use it in a product, service, tender, proposal or patent application
+- submit or present it as your own work
 
-## What each licence means
+This applies to every person and organisation, including companies, employers, suppliers, sponsors and institutions. The only exceptions are rights that exist by law, under an applicable policy or in a written agreement. GitHub's own terms also allow users to view and fork public repositories on GitHub.
 
-These summaries are for convenience only. The full licence texts take precedence.
+Copyright ownership of this part is subject to the BITS Pilani IPR Policy and any written agreements.
 
-### Hardware: CERN-OHL-S-2.0
+**Planned release:** after written approval, the intention is to release hardware under `CERN-OHL-S-2.0`, and gateware, firmware and tools under `Apache-2.0`. Those licences apply only once this file is updated to say so.
 
-You may use, study, modify, make and sell hardware based on these designs. If you distribute modified designs, or products made from them, you must make the complete source available under the same licence and keep the existing notices.
+## Part B: V2–V5 and general documentation (open)
 
-Source location: https://github.com/Sukarnascience/BeeOpenVTX
+V2–V5 are independent work and are not part of the dissertation.
 
-### Gateware, firmware and tools: Apache-2.0
+| Path | Licence (SPDX identifier) |
+|---|---|
+| `hardware/variants/v2_csi_hdmi/`, `v3_csi_uvc/`, `v4_v5_hdmi_bridge/` | `CERN-OHL-S-2.0` |
+| `fpga/variants/v2/`, `v3/`, `v4_v5/` | `Apache-2.0` |
+| `docs/ip_and_compliance/` and root `.md` files | `CC-BY-4.0` |
 
-You may use, modify and distribute the code, including in closed-source products. You must include the licence, keep the existing notices and state which files you changed. Contributors grant a patent licence, which ends for anyone who brings a patent claim alleging that the work infringes.
+The full licence texts are in `LICENSES/` and take precedence over any summary. These licences do not extend to Part A material that a V2–V5 design depends on.
 
-### Documentation: CC-BY-4.0
+A licence notice inside a file takes priority over these tables. Any path not listed is all rights reserved.
 
-You may share and adapt the documentation, including commercially, if you give credit, link to the licence and indicate any changes.
+## Support does not transfer rights
 
-Suggested credit:
+Providing parts, funding, equipment, supervision or advice does not by itself give anyone ownership of this project or a licence to use it, except where the law, an applicable policy or a written agreement says otherwise.
 
-> "BeeOpenVTX" by Sukarna Jana (BeeBotix) and contributors, licensed under CC BY 4.0. https://github.com/Sukarnascience/BeeOpenVTX
+## Credit
+
+Any permitted use must keep the existing notices and credit:
+
+> BeeOpenVTX by Sukarna Jana (BeeBotix). https://github.com/Sukarnascience/BeeOpenVTX
 
 ## Third-party material
 
-Third-party components, libraries, footprints, IP cores and code keep their original licences. They are listed in `THIRD_PARTY_NOTICES.md` and are not relicensed by this project.
-
-FPGA vendor IP and tools are subject to the vendor's own terms. A generated bitstream may contain vendor IP, so check those terms before distributing one.
-
-## File notices
-
-Add the matching notice to each new source file.
-
-**RTL and C/C++**
-
-```text
-// SPDX-FileCopyrightText: 2026 Sukarna Jana (BeeBotix) and BeeOpenVTX contributors
-// SPDX-License-Identifier: Apache-2.0
-```
-
-**Python and shell scripts**
-
-```text
-# SPDX-FileCopyrightText: 2026 Sukarna Jana (BeeBotix) and BeeOpenVTX contributors
-# SPDX-License-Identifier: Apache-2.0
-```
-
-**Hardware** (place in the schematic title block and, where space allows, on the PCB silkscreen)
-
-```text
-Copyright 2026 Sukarna Jana (BeeBotix) and BeeOpenVTX contributors
-Licensed under CERN-OHL-S-2.0
-Source: https://github.com/Sukarnascience/BeeOpenVTX
-```
-
-For files that cannot hold comments, add a text file with the same name plus `.license`, such as `board.step.license`.
+Third-party material keeps its original licence and is listed in `THIRD_PARTY_NOTICES.md`.
 
 ## Contributions
 
-Unless you clearly state otherwise, any contribution you submit is provided under the licence that applies to that part of the repository. By contributing, you confirm that you have the right to submit the work under that licence.
+Contributions to Part B are accepted under the licence shown for that path. By contributing, you confirm that you have the right to submit the work. Outside contributions to Part A are not accepted at present.
 
-## Trademarks
+## Names
 
-These licences do not grant rights to use the BeeOpenVTX or BeeBotix names or logos in a way that suggests endorsement. You may use the names to describe the origin of the work accurately. Other product names and trademarks belong to their owners.
+No permission is given to use the BeeOpenVTX or BeeBotix names in a way that suggests endorsement.
 
 ## No warranty
 
-All material is provided **"AS IS", without warranty of any kind**, and liability is limited as set out in the applicable licence and to the extent permitted by law.
-
-## Legal and regulatory notice
-
-This section is information, not an additional licence condition.
-
-These licences cover copyright and, where stated, related rights such as patents. They do not provide radio certification, spectrum authorisation, aviation approval, export clearance or permission to use third-party patents. Anyone who builds, sells or operates a design from this repository is responsible for meeting the laws that apply to them.
+All material is provided **"AS IS", without warranty of any kind**, to the extent permitted by law. Nothing here provides radio certification, spectrum authorisation, aviation approval or export clearance.
