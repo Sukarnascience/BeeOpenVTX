@@ -278,8 +278,11 @@ Product names and trademarks belong to their owners. Their mention does not impl
 - [VDWT](https://github.com/niko3x/vdwt): integer wavelet video codec
 
 These projects are listed for reference. BeeOpenVTX is not affiliated with them.
-## Academic attribution
 
-Created and maintained by **Sukarna Jana** ([BeeBotix](https://github.com/Sukarnascience/BeeOpenVTX)).
+## Acknowledgements and academic attribution
+
+Created and maintained by **Sukarna Jana** (BeeBotix).
+
+**Tonbo Imaging** supports this project by helping to provide parts and components.
 
 Developed as part of a Master's project / dissertation at **BITS Pilani, Work Integrated Learning Programmes (WILP)**, with V0/V1 as the academic deliverable and V2–V5 as the ongoing community roadmap.
