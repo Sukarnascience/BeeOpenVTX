@@ -221,19 +221,21 @@ Latency should be measured **glass to glass**, from light reaching the camera to
 
 ## RF compliance and safety
 
-You are responsible for operating legally where you are. Rules on frequency, power, bandwidth, licensing and equipment approval vary by region.
+You are responsible for operating legally where you are. Rules on frequency, power, bandwidth, licensing and equipment approval vary by region and can change.
 
 | Region | Starting point |
 |---|---|
-| India | WPC rules and Equipment Type Approval (ETA) |
-| United States | FCC Part 15, or Part 97 for licensed amateur operators |
+| India | WPC/DoT rules for the band used, Equipment Type Approval (ETA), and an experimental licence for R&D testing where required |
+| United States | FCC Part 15 certification, or Part 97 for licensed amateur operators |
 | Europe | ETSI EN 300 440 and national rules |
 
-Before any radiated test:
+**Power limits:** BeeOpenVTX is designed to stay within the legal limits of the selected region. This project does not provide, document or accept changes that unlock higher transmit power.
 
-1. Test through cables and suitable attenuators, or into a dummy load.
+**Testing:** a lab or shielded room does not remove the need for a licence. Before any radiated test:
+
+1. Test through cables and suitable attenuators, or into a dummy load, at the lowest useful power.
 2. Check output power, occupied bandwidth, harmonics and spurious emissions.
-3. Confirm that the frequency, power and equipment are permitted at your location.
+3. Confirm that the frequency, power and equipment are permitted at your location, and get any licence needed.
 4. Never power an RF amplifier without an antenna or matched load.
 
 Publishing a design here does not mean it is certified or approved for use.
