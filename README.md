@@ -28,7 +28,7 @@ The aim is to publish the schematics, PCB layouts, gateware and firmware for the
 - [Licensing](#licensing)
 - [Disclaimer](#disclaimer)
 - [Related projects](#related-projects)
-- [Academic attribution](#academic-attribution)
+- [Acknowledgements and academic attribution](#acknowledgements-and-academic-attribution)
 
 ## Why this project exists
 
