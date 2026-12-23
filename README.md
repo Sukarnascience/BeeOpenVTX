@@ -3,15 +3,13 @@
 **An open-source FPGA digital video transmitter (VTX) and ground station for FPV.**
 
 ![Status](https://img.shields.io/badge/status-design%20stage-orange)
-![Hardware](https://img.shields.io/badge/hardware-CERN--OHL--S--2.0-blue)
-![Gateware and firmware](https://img.shields.io/badge/gateware%20%2F%20firmware-Apache--2.0-green)
-![Docs](https://img.shields.io/badge/docs-CC--BY--4.0-lightgrey)
+![Licence](https://img.shields.io/badge/licence-see%20LICENSE.md-blue)
 
 BeeOpenVTX takes camera video into an FPGA on the aircraft, sends it over a digital radio link, and displays it from a second FPGA on the ground. An ESP microcontroller at each end handles configuration and control. Both ends have hooks for SD card recording.
 
 The aim is to publish the schematics, PCB layouts, gateware and firmware for the whole video path, and to state clearly where closed silicon remains.
 
-> **Status: design stage.** Nothing here is ready to build or fly yet. The RF/baseband link and video codec have not been selected.
+> **Status: design stage.** Nothing here is ready to build or fly yet. The RF/baseband link and video codec have not been selected. V0/V1 is a Master's project and is all rights reserved until its open-source release is approved. See [LICENSE.md](LICENSE.md).
 
 ## Contents
 
@@ -173,13 +171,13 @@ BeeOpenVTX/
 │       └── v4_v5/
 ├── esp_fw/                      # ESP companion firmware
 ├── docs/
-│   ├── thesis/                  # Dissertation material
+│   ├── thesis/                  # Dissertation material (V0/V1 only)
 │   ├── ip_and_compliance/       # IP provenance and RF compliance notes
 │   └── benchmarks/              # Test methods and results
 └── tools/                       # Build, test and analysis scripts
 ```
 
-Build instructions will be added to each variant once its FPGA, toolchain and boards are selected.
+Folders will be added as work on each part begins. Build instructions will be added to each variant once its FPGA, toolchain and boards are selected.
 
 ## Roadmap
 
@@ -193,7 +191,8 @@ Build instructions will be added to each variant once its FPGA, toolchain and bo
 - [ ] Demonstrate the link over a wired or conducted path
 - [ ] Add ESP control and SD recording hooks
 - [ ] Run radiated tests, where legally permitted
-- [ ] Publish design files, measurements and the dissertation
+- [ ] Get approval for the open-source release
+- [ ] Publish design files and measurements
 
 ### Community
 
@@ -235,29 +234,32 @@ Publishing a design here does not mean it is certified or approved for use.
 
 ## Contributing
 
-Contributions are welcome, especially in RTL, simulation, high-speed PCB design, RF, ESP firmware and test methods.
+Contributions to V2–V5 are welcome, especially in RTL, simulation, high-speed PCB design, RF and test methods.
 
 1. Open an issue before starting a large change.
-2. Keep each pull request focused on one variant or shared block.
+2. Keep each pull request focused on one variant.
 3. Include a testbench or test evidence for RTL and hardware changes.
 4. Add an SPDX licence identifier to each new source file.
 5. Record third-party material in `THIRD_PARTY_NOTICES.md`.
 
 **Keep IP provenance clean.** Do not submit leaked vendor files, confidential datasheets, extracted firmware or vendor IP that cannot be redistributed. Do not copy GPL or AGPL code into Apache-2.0 files.
 
-V0/V1 is an academic deliverable, so its scope and acceptance are managed by the project author. V2–V5 are open to community leadership.
+V0/V1 and the shared core are part of an academic deliverable, so outside contributions to them are not accepted at present.
 
 ## Licensing
 
-| Material | Licence |
-|---|---|
-| Hardware designs | [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt) (strongly reciprocal) |
-| FPGA gateware and ESP firmware | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
-| Documentation and figures | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Thesis files | As marked in `docs/thesis/`. University copyright terms may apply |
-| Third-party material | Its original licence, listed in `THIRD_PARTY_NOTICES.md` |
+BeeOpenVTX is an open-source project. V0/V1 will be opened once its release is approved.
 
-A component that needs a different licence, such as GPL-3.0, will be kept separate and clearly marked. See `LICENSE.md` for the full terms.
+| Material | Terms |
+|---|---|
+| V0/V1, shared core, ESP firmware, tools and benchmarks | All rights reserved for now. Open release planned |
+| Dissertation (`docs/thesis/`) | All rights reserved |
+| V2–V5 hardware | [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) |
+| V2–V5 gateware | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| General documentation | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| Third-party material | Its original licence, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
+
+See [LICENSE.md](LICENSE.md) for the full terms.
 
 ## Disclaimer
 
@@ -283,6 +285,4 @@ These projects are listed for reference. BeeOpenVTX is not affiliated with them.
 
 Created and maintained by **Sukarna Jana** (BeeBotix).
 
-**Tonbo Imaging** supports this project by helping to provide parts and components.
-
-Developed as part of a Master's project / dissertation at **BITS Pilani, Work Integrated Learning Programmes (WILP)**, with V0/V1 as the academic deliverable and V2–V5 as the ongoing community roadmap.
+V0/V1 is being developed as a Master's project / dissertation at **BITS Pilani, Work Integrated Learning Programmes (WILP)**. V2–V5 are independent work and are not part of the dissertation.
